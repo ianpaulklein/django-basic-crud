@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; background: #f6f6f6; margin: 0; }
+.container { max-width: 800px; margin: 30px auto; padding: 0 16px; }
+a { text-decoration: none; color: inherit; }
+h1 { margin: 0 0 16px; }
+.row { margin-bottom: 12px; }
+.list { list-style: none; padding: 0; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 14px; margin-bottom: 10px; }
+.title { font-weight: 700; margin-bottom: 6px; }
+.desc { color: #444; margin-bottom: 10px; }
+.actions { display: flex; gap: 8px; }
+.btn { display: inline-block; padding: 8px 12px; border-radius: 8px; border: 1px solid #ccc; background: #fff; }
+.btn.secondary { opacity: 0.8; }
+.btn.danger { border-color: #d33; color: #d33; }

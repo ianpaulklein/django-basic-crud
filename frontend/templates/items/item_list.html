@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="row">
+    <a class="btn" href="/create/">+ Create Item</a>
+  </div>
+
+  <ul class="list">
+    {% for item in items %}
+      <li class="card">
+        <div class="title">{{ item.title }}</div>
+        <div class="desc">{{ item.description|default:"(no description)" }}</div>
+        <div class="actions">
+          <a class="btn" href="/edit/{{ item.id }}/">Edit</a>
+          <a class="btn danger" href="/delete/{{ item.id }}/">Delete</a>
+        </div>
+      </li>
+    {% empty %}
+      <li class="card">(No items yet)</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
